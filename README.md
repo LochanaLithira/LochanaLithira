@@ -187,7 +187,7 @@ I am deeply fascinated by how intelligent systems 🤖 and data-driven technolog
 
 <h3 align="left">Activity:</h3>
 
-![Supuna97's Graph](https://github-readme-activity-graph.vercel.app/graph?username=LochanaLithira&custom_title=Lochana's%20GitHub%20Activity%20Graph&bg_color=0D1117&color=00FF00&line=00FF00&point=00FF00&area_color=FFFFFF&title_color=FFFFFF&area=true)
+![Lochana's GitHub Activity Graph](./assets/activity-heartbeat.svg)
 <br>
 <br>
 <p  align="center">

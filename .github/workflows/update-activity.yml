@@ -1,0 +1,47 @@
+name: Update activity graph
+
+on:
+  schedule:
+    - cron: '20 */2 * * *'   # every 2 hours
+  workflow_dispatch:         # manual trigger allowed
+  push:                      # redraw when the script or this job changes
+    branches: [main]
+    paths:
+      - scripts/update_activity.py
+      - .github/workflows/update-activity.yml
+
+permissions:
+  contents: write
+  actions: write             # lets the job keep its own schedule switched on
+
+concurrency: update-activity
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Draw the graph
+        run: python3 scripts/update_activity.py
+
+      - name: Commit if it changed
+        run: |
+          git add assets/activity-heartbeat.svg
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update activity graph [skip ci]"
+          git pull --rebase
+          git push
+
+      # GitHub pauses schedules in quiet repos after 60 days; this resets that timer.
+      - name: Keep the schedule active
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/update-activity.yml/enable"
