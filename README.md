@@ -197,6 +197,13 @@ I am deeply fascinated by how intelligent systems 🤖 and data-driven technolog
 
 <h3 align="left">Achievements:</h3>
 
+<p align="center">
+  <img src="./assets/achievements/pull-shark.svg" alt="Pull Shark x4" />
+  <img src="./assets/achievements/pair-extraordinaire.svg" alt="Pair Extraordinaire x3" />
+  <img src="./assets/achievements/quickdraw.svg" alt="Quickdraw" />
+  <img src="./assets/achievements/yolo.svg" alt="YOLO" />
+</p>
+
 <!--[![An image of @supuna97's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/supuna97)](https://holopin.io/@supuna97)
 <br><br><br>
 
