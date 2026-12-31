@@ -36,13 +36,13 @@ I am deeply fascinated by how intelligent systems 🤖 and data-driven technolog
 
 - 🌱 I’m currently learning **-**
 
-- 👨‍💻 All of my projects are available at <!--[supun's workspace](http://supun.traditionalme.life) -->
+- 👨‍💻 All of my projects are available at [my GitHub repositories](https://github.com/LochanaLithira?tab=repositories)
 
 - 💬 Ask me about **Java, Python, PHP and NodeJS**
 
 - 📫 How to reach me **lithira505@gmail.com**
 
-- 📄 Know about my experiences <!--[my experiences](http://supun.traditionalme.life/#resume) -->
+- 📄 Know about my experiences [my LinkedIn](https://linkedin.com/in/lochana-lithira-202528343)
 
 <br>
 <h3 align="left">Connect with me:</h3>
@@ -105,7 +105,7 @@ I am deeply fascinated by how intelligent systems 🤖 and data-driven technolog
 <br>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=LochanaLithira&theme=matrix&no-frame=false&no-bg=true&margin-w=4" alt="GitHub Trophies"/>
+  <img src="https://github-profile-trophy-alpha.vercel.app/?username=LochanaLithira&theme=matrix&no-frame=false&no-bg=true&margin-w=4" alt="GitHub Trophies"/>
 </p>
 
 
@@ -120,12 +120,12 @@ I am deeply fascinated by how intelligent systems 🤖 and data-driven technolog
 <div align="center">
 <br>
  
- ![](https://nirzak-streak-stats.vercel.app/?user=LochanaLithira&theme=chartreuse-dark&hide_border=false)<br/>
+ ![](https://streak-stats.demolab.com/?user=LochanaLithira&theme=chartreuse-dark&hide_border=false)<br/>
 
 <br>
 <br>
  
-![](https://github-readme-stats.vercel.app/api?username=LochanaLithira&theme=chartreuse-dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://github-readme-stats.sumanth-talluri.vercel.app/api?username=LochanaLithira&theme=chartreuse-dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
 
 <br>
 <br>
