@@ -61,39 +61,89 @@ I am deeply fascinated by how intelligent systems 🤖 and data-driven technolog
 
 <h3 align="left">Languages and Tools:</h3>
 
+- AI and Voice
+<p align="left">
+  <img src="./assets/icons/livekit.svg" alt="LiveKit" />
+  <img src="./assets/icons/openai.svg" alt="OpenAI" />
+  <img src="./assets/icons/claude.svg" alt="Claude" />
+  <img src="./assets/icons/gemini.svg" alt="Gemini" />
+  <img src="./assets/icons/deepgram.svg" alt="Deepgram" />
+  <img src="./assets/icons/assemblyai.svg" alt="AssemblyAI" />
+  <img src="./assets/icons/elevenlabs.svg" alt="ElevenLabs" />
+  <img src="./assets/icons/cartesia.svg" alt="Cartesia" />
+  <img src="./assets/icons/langgraph.svg" alt="LangGraph" />
+  <img src="./assets/icons/langfuse.svg" alt="Langfuse" />
+</p>
+
+- Machine Learning
+<p align="left">
+  <img src="./assets/icons/scikit-learn.svg" alt="scikit-learn" />
+  <img src="./assets/icons/pandas.svg" alt="pandas" />
+  <img src="./assets/icons/numpy.svg" alt="NumPy" />
+  <img src="./assets/icons/matplotlib.svg" alt="Matplotlib" />
+  <img src="./assets/icons/streamlit.svg" alt="Streamlit" />
+  <img src="./assets/icons/jupyter.svg" alt="Jupyter" />
+</p>
+
 - Backend
 <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=php,java,nodejs,py,express" />
-  </a>
+  <img src="./assets/icons/python.svg" alt="Python" />
+  <img src="./assets/icons/fastapi.svg" alt="FastAPI" />
+  <img src="./assets/icons/flask.svg" alt="Flask" />
+  <img src="./assets/icons/java.svg" alt="Java" />
+  <img src="./assets/icons/spring-boot.svg" alt="Spring Boot" />
+  <img src="./assets/icons/node-js.svg" alt="Node.js" />
+  <img src="./assets/icons/express.svg" alt="Express" />
+  <img src="./assets/icons/php.svg" alt="PHP" />
+  <img src="./assets/icons/sqlalchemy.svg" alt="SQLAlchemy" />
 </p>
 
 - Frontend
 <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,redux,tailwind,materialui" />
-  </a>
+  <img src="./assets/icons/typescript.svg" alt="TypeScript" />
+  <img src="./assets/icons/javascript.svg" alt="JavaScript" />
+  <img src="./assets/icons/react.svg" alt="React" />
+  <img src="./assets/icons/next-js.svg" alt="Next.js" />
+  <img src="./assets/icons/redux.svg" alt="Redux" />
+  <img src="./assets/icons/tailwind-css.svg" alt="Tailwind CSS" />
+  <img src="./assets/icons/material-ui.svg" alt="Material UI" />
+  <img src="./assets/icons/html.svg" alt="HTML" />
+  <img src="./assets/icons/css.svg" alt="CSS" />
+  <img src="./assets/icons/vite.svg" alt="Vite" />
 </p>
 
 - Database
 <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
-  </a>
+  <img src="./assets/icons/postgresql.svg" alt="PostgreSQL" />
+  <img src="./assets/icons/mongodb.svg" alt="MongoDB" />
+  <img src="./assets/icons/mysql.svg" alt="MySQL" />
+  <img src="./assets/icons/dynamodb.svg" alt="DynamoDB" />
+  <img src="./assets/icons/sqlite.svg" alt="SQLite" />
 </p>
 
-- Cloud Servers
+- Cloud and DevOps
 <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=firebase" />
-  </a>
+  <img src="./assets/icons/aws.svg" alt="AWS" />
+  <img src="./assets/icons/amazon-ecs.svg" alt="Amazon ECS" />
+  <img src="./assets/icons/amazon-ecr.svg" alt="Amazon ECR" />
+  <img src="./assets/icons/amazon-s3.svg" alt="Amazon S3" />
+  <img src="./assets/icons/aws-lambda.svg" alt="AWS Lambda" />
+  <img src="./assets/icons/docker.svg" alt="Docker" />
+  <img src="./assets/icons/github-actions.svg" alt="GitHub Actions" />
+  <img src="./assets/icons/firebase.svg" alt="Firebase" />
 </p>
 
 - Tools
 <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,figma,idea,vscode,postman,linux" />
-  </a>
+  <img src="./assets/icons/git.svg" alt="Git" />
+  <img src="./assets/icons/github.svg" alt="GitHub" />
+  <img src="./assets/icons/figma.svg" alt="Figma" />
+  <img src="./assets/icons/intellij.svg" alt="IntelliJ" />
+  <img src="./assets/icons/vs-code.svg" alt="VS Code" />
+  <img src="./assets/icons/postman.svg" alt="Postman" />
+  <img src="./assets/icons/linux.svg" alt="Linux" />
+  <img src="./assets/icons/pnpm.svg" alt="pnpm" />
+  <img src="./assets/icons/pytest.svg" alt="pytest" />
 </p>
 
 <br/>

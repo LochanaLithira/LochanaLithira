@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="79" height="84" viewBox="0 0 79 84" fill="none"><style>.n{fill:#e6edf3}@media(prefers-color-scheme:light){.n{fill:#1f2328}}</style><defs><clipPath id="c"><rect width="256" height="256" rx="60"/></clipPath></defs><svg x="11.5" y="2" width="56" height="56" viewBox="0 0 256 256">
+    
+        <g transform="translate(0, 0)">
+          <svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="256" height="256" rx="60" fill="#049789"/>
+<path d="M127.5 41C79.743 41 41 79.743 41 127.5C41 175.257 79.743 214 127.5 214C175.257 214 214 175.257 214 127.5C214 79.743 175.257 41 127.5 41ZM122.993 196.839V142.581H92.8306L136.167 58.1615V112.419H165.203L122.993 196.839Z" fill="white"/>
+</svg>
+
+        </g>
+        
+  </svg><text class="n" x="39.5" y="75" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600">FastAPI</text></svg>
