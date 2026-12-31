@@ -124,10 +124,7 @@ I am deeply fascinated by how intelligent systems 🤖 and data-driven technolog
 - Cloud and DevOps
 <p align="left">
   <img src="./assets/icons/aws.svg" alt="AWS" />
-  <img src="./assets/icons/amazon-ecs.svg" alt="Amazon ECS" />
-  <img src="./assets/icons/amazon-ecr.svg" alt="Amazon ECR" />
-  <img src="./assets/icons/amazon-s3.svg" alt="Amazon S3" />
-  <img src="./assets/icons/aws-lambda.svg" alt="AWS Lambda" />
+  <img src="./assets/icons/azure.svg" alt="Azure" />
   <img src="./assets/icons/docker.svg" alt="Docker" />
   <img src="./assets/icons/github-actions.svg" alt="GitHub Actions" />
   <img src="./assets/icons/firebase.svg" alt="Firebase" />
