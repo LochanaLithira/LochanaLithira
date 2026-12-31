@@ -1,10 +1,7 @@
 <p align="center">
- <a href="https://github.com/CodeWhiteWeb/CodeWhiteWeb">
-  <img src="https://readme-typing-svg.herokuapp.com?color=%2300FF00&center=true&vCenter=true&lines=Hi+%2C+welcome+to+my+Github+Profile&speed=40">
-</a>
+  <img src="./assets/intro-matrix.svg" alt="Hi, welcome to my GitHub Profile. Lochana Lithira: Voice AI, Machine Learning, Data Science" />
 </p>
 
-<h1 align="center">Hi 👋, I'm Lochana Lithira</h1>
 <h3 align="center">A Passionate Machine Learning & Data Science Enthusiast from Sri Lanka</h3>
 <p align="center">
 I am deeply fascinated by how intelligent systems 🤖 and data-driven technologies 📊 are transforming the modern world. Witnessing the rapid evolution of Machine Learning and Artificial Intelligence inspired me to pursue software engineering with a focus on ML and Data Science. My passion continues to grow as I explore new algorithms, analyze real-world data, and build innovative solutions that make technology smarter and more impactful 🚀
