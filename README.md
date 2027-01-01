@@ -1,56 +1,19 @@
 <p align="center">
-  <img src="./assets/intro-matrix.svg" alt="Hi, welcome to my GitHub Profile. Lochana Lithira: Voice AI, Machine Learning, Data Science" />
+  <img src="./assets/intro-matrix.svg" alt="Hi, welcome to my GitHub Profile. Lochana Lithira: Machine Learning, Data Science, AI" />
 </p>
 
-<h3 align="center">A Passionate Machine Learning & Data Science Enthusiast from Sri Lanka</h3>
-<p align="center">
-I am deeply fascinated by how intelligent systems 🤖 and data-driven technologies 📊 are transforming the modern world. Witnessing the rapid evolution of Machine Learning and Artificial Intelligence inspired me to pursue software engineering with a focus on ML and Data Science. My passion continues to grow as I explore new algorithms, analyze real-world data, and build innovative solutions that make technology smarter and more impactful 🚀
-</p>
+<h3 align="center">Machine Learning, Data Science & AI Enthusiast from Sri Lanka</h3>
 
+<img align="right" alt="Lochana coding in a green control room full of data screens" width="400" src="./assets/about/matrix-room.svg">
 
-<h3 align="center">👀 <b>Visitor's Count</b></h3>
-
-<!--PROFILE_STATS_START-->
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Views%20(14d)-1-1e90ff?style=flat-square&logo=github" alt="14-day views"/>
-  <img src="https://img.shields.io/badge/Unique%20Visitors%20(14d)-1-8a2be2?style=flat-square&logo=github"/><br><br>
-  <img src="https://img.shields.io/badge/All--Time%20Views-1513-00c853?style=flat-square&logo=google-analytics"/>
-  <img src="https://img.shields.io/badge/All--Time%20Visitors-28-2e7d32?style=flat-square&logo=google-analytics"/>
-</p>
-
-<p align="center"><sub>Last updated: 2026-01-30 01:08 UTC</sub></p>
-
-<!--PROFILE_STATS_END-->
-
-
-
-
-<img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
-<br><br>
-
-- 🔭 I’m currently working on **-**
-
-- 🌱 I’m currently learning **-**
-
-- 👨‍💻 All of my projects are available at [my GitHub repositories](https://github.com/LochanaLithira?tab=repositories)
-
-- 💬 Ask me about **Java, Python, PHP and NodeJS**
-
-- 📫 How to reach me **lithira505@gmail.com**
-
-- 📄 Know about my experiences [my LinkedIn](https://linkedin.com/in/lochana-lithira-202528343)
-
-<br>
-<h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/lochana-lithira-202528343" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="supunnanayakkara" height="30" width="40" /></a>
-<!--<a href="https://stackoverflow.com/users/9565088/supun-nanayakkara" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="supun-nanayakkara" height="30" width="40" /></a>-->
-<!--<a href="https://www.facebook.com/profile.php?id=100010551151142&mibextid=ZbWKwL" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="supun.nanayakkaraii" height="30" width="40" /></a>-->
-<!--<a href="https://www.instagram.com/lochana_lithira/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="supun___lk" height="30" width="40" /></a>-->
-<!--<a href="https://www.youtube.com/@supunnanayakkara" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="supun nanayakkara" height="30" width="40" /></a>-->
+  <img src="./assets/about/row-work.svg" alt="Working on: Machine Learning, Data Science and AI" /><br>
+  <img src="./assets/about/row-ask.svg" alt="Ask me about: Python, Java, PHP, Node.js and AI" /><br>
+  <a href="https://github.com/LochanaLithira?tab=repositories"><img src="./assets/about/row-code.svg" alt="Projects: see all my repositories" /></a><br>
+  <a href="mailto:lithira505@gmail.com"><img src="./assets/about/row-mail.svg" alt="Email: lithira505@gmail.com" /></a><br>
+  <a href="https://linkedin.com/in/lochana-lithira-202528343"><img src="./assets/about/row-in.svg" alt="LinkedIn: lochana-lithira" /></a>
 </p>
-<br>
+<br clear="both">
 
 
 <p  align="center">
